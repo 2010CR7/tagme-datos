@@ -1,0 +1,111 @@
+{
+ "updated": "2026-12-12T10:17:52Z",
+ "source": "Google Noticias (titulares y enlaces a cada medio)",
+ "items": [
+  {
+   "kind": "precio",
+   "text": "Consumidores habrían gastado US$2.170 millones extra en combustibles tras el bencinazo de marzo",
+   "source": "BioBioChile",
+   "time": "2026-12-11T19:30:15Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON3pHNFY3TVY1U2NER3hKcmQ5QmNTV0JJZjBhUXNZTVo1Ykt3U09EcGU3dC1tUDFsZHJGc0VWcXEtSUpnSlpDNTZJV2lUR3dVSXEydkdJSklmNldXdU5aNzFPNi1GY0c3TTI0c01HWWcwQkdMcjN3UHlHbkFxT1NIZUhIU2xZZnpOakNlc0NqbE5vY0xxNEwtX2JQS0ZtejlYTVV2WTlhWG81U1RKTFpQY0lEWmw3WlRjLWJaLUFyVko3T2plaklQMzIxYUF4RndPSmg3SEpYeFI2NFVrQU1HQkZsYlBIeUNKaExLc256Z2hhVjltMmMxUDVGTURoNGMyc1V5TGFwOUE?oc=5"
+  },
+  {
+   "kind": "noticia",
+   "text": "Choque en Ruta 5 Sur: camión colisiona con cuatro vehículos y obliga a restringir tránsito",
+   "source": "Radio Agricultura",
+   "time": "2026-12-11T14:14:58Z",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMy1qWXpzZnFHcVRLc0I2a0FnY3RENy1IN3FWV1p6bkJsQUE4ODNra1I0ZVFvLUo3bHJiLU40eDJqWTIwSWJnRGlHZGFwZ3FtYTY0Vm1aSHNfYlc5VXVPNElDNW5ybHFJSHNDYk9fZGRZMG5rbGoxSHV0TGFVNG5vZ2JGbW8tSmtieGMwZWYteW50Y0U0RmdITDRFQ2hhUFZITENkLVFERjE0a2RvakVjUktnS1kyRDhOeE1QcFJfbmhEejkwb3FPbmNaM1pOMXJfTXhhU3ZiWmFBTTFZQTU0em5Kaw?oc=5"
+  },
+  {
+   "kind": "noticia",
+   "text": "MOP publica licitaciones para ampliar Ruta 150 y Autopista Concepción-Talcahuano",
+   "source": "BioBioChile",
+   "time": "2026-12-11T13:40:39Z",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU05HNDdxa1ljbGJZcWtjYnBIUS1mcVBsWTJRdFVPTWx6bVpRX3BLY2IyUVpPdEkzNmJKR1VORndUZVBFcVpRTU5GV2NDaWE2eUsydVA1UHAxUkt5Q29nUDZybVRmWElEcGVPU0V2ZXYxREQtVkIxMGpCUmtLZUo3ZXRLNlJrSHhfMHZwWEpjaXhqMG5pMFFSOFpKbFZHLUhmT0pYZjYzMUJrWmdoRXdWeExxMkJKVDJmb2hwRUZEU1JUcENLR1k3QVo0dUYwMlNYQTU3UHlPWlBOaURmSFkyVFdVUkRRUWE0Mk5xampUX05YOEk?oc=5"
+  },
+  {
+   "kind": "aviso",
+   "text": "Emergencia en Estación Central: incendio afecta a dos viviendas y obliga a desviar el tránsito",
+   "source": "Radio Agricultura",
+   "time": "2026-12-11T12:39:26Z",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQnEyZzd0QXZScmhZR2xnLUxVZmp0SmNXRWRlOUM4c1huSnlKZE96dlhvQVN1NlprelhtMFB3THdwVWNCa2NjY0F2Y2ZpNjdnZU1ocmtTeXhRdnhuLWl3NHpwU0dJQzFRa0JhVzFLQ0FsYmgwRlRJNUI0dGtEcjVIQzlJVkFGMVBuN01SVFllczJtVDN3OEt2a1lINXNnbEQzenFvS2RaRlBEVXFUeTh0dWZnaFZwUHY4YlBNbnU4dkpwRkJqbF9Wem5sY1dHbmJ1ZDZmZ2hSMUFUVlVpTjR1REV3YkdwR1Fx?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Empresas y personas habrían gastado US$ 2.170 millones de forma adicional en combustibles tras el “bencinazo” de marzo, según la CCS",
+   "source": "CNN Chile",
+   "time": "2026-12-11T11:15:18Z",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZUJpWmx2RzlSajZudUlTM0VmbWV3WDF0SkF4ZFBlTnl5MEdHR0hNY1pkTUdaQzFmb2VXV3Yxbm5GLWsyNXNKZFBoMjdMOTdUemZfSHd3azkzRThQS2RoTnNNQVVvdVJObmRPUDFUUzBibmQ5ZndOcVM5Rncwam1EOUFtT0wwQWhvWmtNRjhjajB2LXpHaDl3R0V0VFNhV2hqNDd1Z0Z2VmVNbzY5YWtMYmE5MlRYcTdJSnE3T1pUMXRRaVRnQXdHaXJaLTVZWGpXQUdpMUVTZlJSLW5ENmJjUVJlY3R1WnNOZE12bFRNR3U?oc=5"
+  },
+  {
+   "kind": "noticia",
+   "text": "Renovación de licencia de conducir 2026: quiénes tienen prórroga y hasta cuándo",
+   "source": "El Mostrador",
+   "time": "2026-12-11T08:28:19Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRzFybGRXQ0tSNjg3bFA1eS1fSnV6X0U0QmpDbktJampGUWxnd3hVSGtsN3FTY2hGSy1BNlNkMVNKc3F0MU5qc2NfWGlIVlhXOUc1VXFiamQyU3BoUW5WakZZaEZ0cEstUlY0Xy13Vk5nN2w4M0FrQ3U4RlctSmtjMk1kVmdvdlpEOFVHSXlWQVJxZ0dsR1dlUFh4V3ZtdVlfRGJmZE9sYTlENG90a3VHU3dDM3hTM0ZTVy1RNjJ1eXp4U0RubkQ4dExR?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "El paro de camioneros expone el costo de haber debilitado el Mepco y deja a Kast contra el reloj antes de su viaje a Asia",
+   "source": "Interferencia |",
+   "time": "2026-12-11T05:00:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzFKYVZrV2VTbWNMODdwNm0wZ05rZ2p0OUdhUnhlenNXcjZZdTFUb2ZZbHQ1czNoeHVZNTBfMWhkZWxJN2h4VVFMaUlEOUZpR0laSGRPdkJ4ZjNIeU5EZWppSTRPWVNVYXM5ZzVJOUZvVUNSZEI4NGlVZGtBN2trb1ZzbWwwUkFpX3RHR2g0Zk55R09SUFdpYmx4ZnI5S1RDVkFEMW1DYTVVVkJLbnBYMlNsQWw0U2lhalZGXzdkalI?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Gobierno avanza en negociaciones para rebajar el TAG: cinco nuevas autopistas podrían tener descuentos",
+   "source": "Chilevisión",
+   "time": "2026-12-11T01:13:48Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUm1JX01CTXRQWVNqMkVSQWpESWJLbVotcHk2ZE56N25reFpZNU41b2pCcjA1THpNR0dabWZRQ0tKUnpHMlBJM2ZFSW9DVjU5eWFoM1ZSNV9XdGhubThwTlFyZ2hHOGNwVjZQUmY3QjFYNEdScXFuQzJ4bDFZWmhJdWxSX1JSaUo2Vk8yaW9xX09tVHJOT0M3Y1BqaUdaZHhybl9NOTRPMGEwLWNNY1FZYXVXNkhXa19Ub3B6YXpzZ1Z5ZGtHN0lldG54R1EtTTF6czY2QnJ5N0t6M0dndEhsYQ?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Descuentos en bencina de hasta $300 por litro: Qué día y con qué tarjeta conviene cargar en diciembre",
+   "source": "Meganoticias",
+   "time": "2026-12-10T20:00:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObktnNzNKNVZLOVB1M0JobnQ4SURqU2hVR0JXMnNLTlI3emFRaXgwbk05dnczZUliVmUxakplYUllMXBpN3d4UGw5VXRzVGNLTWtSelQyZHl6RzR0MVUxYkp2bnZUSzFBMEVkbGZsWGtiVkoxUmwyM0RRbzE0cTdNU3dtaE9xVVIwSzR2RV9DS1dvOU9KbzhzM29TNzZIVC1reWNN0gGoAUFVX3lxTE1PWXF0WVgzUGhiSFhoZVI4NzhKNUx6THpCRTZBajRla0FUUHZuZ3lqb3JLdDgzTVJtX3JrM3JPbmIya3FkU1cwSjVjREctT1ZWelBTZFZ1enAtTWJxUFFlV0lXcEhhbllNb25PczFwMk04WkVwY18yQkpXT0NxcmxodDlSSzQzUWx2R01BeWhmSFNvb2tZQnZOMGNmVlE4M2dXZmxXV0R2Wg?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "'Espero que tengamos una NaviTAG': Biministro De Grange adelanta nuevas rebajas en las tarifas del TAG",
+   "source": "Meganoticias",
+   "time": "2026-12-10T19:10:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnhUWjAzYmtPMlhDczVNZERuSHNLS1ZCUlhLdjc5dWZndUZZaHNTLXRzcFc4R2YwMUY2dEoxNXNSRjBYdWdTQmVLYWZOY1N3RFVuTmZxcEk2NWlFVEpObUFBa2ZXUWlOekoxLTFOMXJTRTdDRUdabFB4ZDlSVnUtY0g4eFdNZWNrajl4Zno1WERNS1FtcWNuRWk0MDVsWnlLSExLdjBFUmVueU1CX1B4MDJ3a9IBuAFBVV95cUxOVXdCTzRzbTZmUS1BT3hSdzQ4SFlFZ09tSjhTSlBUNnJqcVZYbV9qMkxCT1VkdXNxYjBrY0RoSW95aW9vYk1mQnJCZjk3SGp3a0I5dWZsVDNtaUVGSGs4X0dSaFhXbFluemZxSWNoSWlycjBGQ1ZLb0FRQ19UcnQ3UnVQei1oY1BOcXhOaHdZUzdyT1Y4QllSUEtwaV9nVE5qUWY1UlR0OHlfUmxJS3Q4ZGxNcE1WR1dH?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Para frenar alza de pasajes: Diputado Araya solicitó extender hasta junio 2027 el bono de combustibles para colectivos de Antofagasta, Calama y Tocopilla",
+   "source": "SoyChile.cl",
+   "time": "2026-12-10T16:21:06Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2pzcWYzeXNkdVZyRmhNeGtyaWZyYlp0ZjVnS3d6RVhZSUYwSTZ4WHF3MVJYN0JUd2xGSC0tbkNISUJmLWhhQ0EwemE3d3VEVVUxUjZPVUJSSmtaMWJNSklTQ3ZVMllDbEFMT0psOWdXNkZCSWc0S2lRdW84TUs3Wk5MdTY0Rk9Ra0VCc1kxaGg1ZlR5blE?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Parafina bajó $62,6 por litro: cuánto variaron los precios de los combustibles desde este jueves",
+   "source": "El Dínamo",
+   "time": "2026-12-10T13:43:55Z",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHZUd08yV2M5VnNqYzd3enhNSElRMkJ4V0ZWRjFGQ3FyVGg1Y0lxdnNKeTJfQzVldUEwYmQzc0ZTdVdmWjZJdXFGX245ZjlMZWVJWk9sRWZGenJ6X2NYUkNoOGlMWVVBVEpYR0RFMUFwVDFkZzNDdklpX0RfX3dFTTdDckc5Z3BPZmZVRXMtZy1TU193cUF1WC1pSGp1T0N2V0ZIejRMbjhFcTJYcTFyUkFyc0VzbEwzM3Rxbm5JTzJoZmFOcXQ0MEN0ODdQVFFmZEpvSDRJRWlZa0VsZXc?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "De Grange adelanta nuevas rebajas del TAG en tres regiones: \"Espero que tengamos una NaviTAG\"",
+   "source": "BioBioChile",
+   "time": "2026-12-10T13:24:19Z",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd0YtbV9WVm96azJMaW8xUm95X0FmMDJZNFRoM3Z1WENFNE5JSUYtVXJTaW9iRktCN1AyOTRPdXdOUzdoNVJDeHY3QnN0QTdlVlBCbGMxdnhMeUZReDFhODRRTmxqenpFamR4TjNxNktQUWVRTmktZnVfNzBici1rU0pLaXBjaEFzdVBjQ3Z4b0NqVWNhWHRiMFF6QWdXZGNvSm13Yi1BMkc0cVl4R0M1UWxwdVRXd3IxU3VyU3pYZWtBXzdZWl9rcGNaMHhWcElFbWZlczB6V2xJZlJKd0ptS09aRHo3Rmt5THNCNGF2Yw?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "“Navi-TAG”: De Grange espera cerrar acuerdo para bajar precio por uso autopistas antes de fin de año",
+   "source": "La Tercera",
+   "time": "2026-12-10T12:45:02Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT0pIaWNMdURpQ2NUb2U2SDgwN00wRHhCMlFLV3VkdVJ3M0tURFhMRU1RbDJ5Y3FHRFhvRUpnaEZfZi1OZ1hqZTJvSGVDS0JtQVY3Ny1CNHkyR3h1NHVMYzQycEpfNE5odnpSNk4tRlJlSXZzMVMzRnNHdlpxYmFfbmFjcU90SlhESmRTMWRuOFBsTmVacjVJSlkwVktsRGNFX1pFcm93VGV2dGpuNXJWRHJvSjBhYWJYZjJTWjRCLUhkWFIwcHAxdHR6d3Z6dVlKUDNTNE43YThUcEZPdFlkNA?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Biministro De Grange anticipa nuevas rebajas del TAG en cinco autopistas y revela preacuerdo: “Espero que tengamos una NaviTAG”",
+   "source": "The Clinic",
+   "time": "2026-12-10T12:10:17Z",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWHNTZnJVUWJMSEh0c002bWVWNmhGUllvNk90VE9qM0lRX1NKNmZnck1xckJ4V2laQ1pNVWxfNzl0V2FVTWhBcERORi02VEtvUHdiM3BGeWpRd19faGlkNHdQamhfR2d5U3k5NlI2YmhHYnl1ejB3MU1WNE5EYV8xZ0VCU2oxWS1MRXJaWk8zWkhaVXNQUVljeENmOWdrUnc1YXduWm1uQ004LS11dTBxNmNoTnJWajY2WlhidXU1WTluOURkYjhiejB1TFRhSjIwTnFoZWVIN016SEZrX0gxb21LZEpKWm84MDlieVR3b0VCTWM?oc=5"
+  }
+ ]
+}
