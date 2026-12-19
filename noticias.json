@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-19T19:47:11Z",
+ "source": "Google Noticias (titulares y enlaces a cada medio)",
+ "items": [
+  {
+   "kind": "aviso",
+   "text": "Red Movilidad anuncia desvíos de buses en Santiago para este fin de semana: revisa los recorridos afectados",
+   "source": "Radio Agricultura",
+   "time": "2026-12-19T18:11:12Z",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYjJPNkNCeGN0bVhKOG45a2czUGxqZm9FNFBicWVrVVNtOGNvVjlsZ2QyN3E4N1VSZ0M5eWprNEpOM040T1Rlb0tqbTBYRkQ2SE0tYmY1YnBjOVQ3V2RyQldSOTFkTlJtTlJpQ2FzaXpSSmNYRWlzNHlieE0zeHR6RjJUV1huTGwxMm94Y2Rab25YZGxlb09vbDFSNjc5UVRrY1M2M005eTRCX3JVNTJwQUN3QVhJZWdNN1ZfcHA2MlNSa2k5N1U1Y3JhdXdiVjI5QWxJa3BZOWRCTEhQNUZ4OHZHdC1NN3pfT01HSEhFbl95aUZjcWtnSkZJNUxpeXhU?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "Rebaja del peaje más caro de Chile: nuevos precios por vehículo",
+   "source": "El Mostrador",
+   "time": "2026-12-19T13:29:42Z",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVDJVMDR2Vm1GQnZaOWhkYjZzWGU5WU5tcTAxTy1uWmdoWU4xTGxNQWF5eklVd0lmMzdmd1ZtQzFScFJXMTFTSnhES0hNUnVOUWQtSS1YVktfSklCeklqSDkwaWExS1JaalFsZ0t2cGROUjZSMlBNQU9zRnZKaXl1TXlFMFp3bGxhY2lEbHl0TE9aa0Nlck9kR2NKRkJVNkdYcU5TeDV1SGpBcXA2RTl4NFRnWUxBVXJDS29EVDBwd0ZkYk5BN09RY3NkbHRaekNmYS1wcjE2OE1ES3lm?oc=5"
+  },
+  {
+   "kind": "noticia",
+   "text": "PDI incautó diversos fuegos artificiales en un control carretero en Peaje Púa",
+   "source": "SoyChile.cl",
+   "time": "2026-12-18T21:16:59Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTg2VS1LNnE5WmluSDU1U1ZHWHJNSlhrdnlZVWhKSGZqcjF4MDg1dW10V2x3UkQ0Si1uc3NTUXBweFlMVm9fdlF5YjZLVzN1WjBWRGxuQ1FaQVdIUW5IRnk5bEYteE9lWmhTS2RWeENjdTc1N2RYNWNhVlZVUWhxazJQZmRTNi1rd1pqNVBfZGdablpfR0E?oc=5"
+  },
+  {
+   "kind": "precio",
+   "text": "ENAP confirma el nuevo precio de las bencinas en Chile desde el jueves 17 de diciembre",
+   "source": "Radio Concierto Chile - Sólo grandes can",
+   "time": "2026-12-16T20:21:08Z",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpLLW1qSlJ4dEJqV3FCV0tSZHBGVGlUdG1tYkhWX3R0MUNjc2p2aGtDaW83b2NubEpIZVdVUXRUTU1xdkxhSXNaR3hKYjJRZnk4SWl0TE1fa2pETGlaSlJyQlQyVDRtb2gyZ3FBZzRSbTlLekFYeXpMR0xXa3dCaV9vd3lGRG1XM3FzOVRBaWNtU01hS3FlTmlXVXhQeXpDTm4tRm90S1NNZ202TGZaTUNTRkQ4Q1ROQUNhc9IBwgFBVV95cUxOYV9VejZtM1JpZk04VnU1OFplMkVYV1JpLXdUMWFJbGtwLWtKRm15dFgxYXNMbVdyUGV2VV8tMk9zQ0tOV0xlbDFUcXZHUW1LaHRUVVg4cUQ4LVRYUk8yYmYzQjd3eEJvcmRVZ1kwS1NSRFgxMW9Mb0hMTmswTmRlXzlHcVJUbWpQV3lVR3l2cmRCVEZEOGJBcWZYYXVSd0Z5VnRwcWFzT0V6aDNSUmRpcWJ0am1CLTZmU0lqU0JRVjh5dw?oc=5"
+  },
+  {
+   "kind": "noticia",
+   "text": "Queda poco para renovar la licencia de conducir: ¿quiénes tienen prórroga y hasta cuándo?",
+   "source": "El Mostrador",
+   "time": "2026-12-16T08:00:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU2VCSlVoc2x0Z1lLMlB5a09hbnJPbnUwZkRmandDNGlYZ0w3TGhSd2s1OC1FTE5TcnJjX0tYMWtXd1lBVzMzaWVpc1pwWnlMeW5sTFlMVGJTWkstYlgyQzB4R0M2bFF3Z21HNTEtb3RRbFl1VU5mdzhMelkweVNBa2oxcHRHUkxvd1FSaVk3dGNScEhJTURoWTFnbFdkZ3ZwR0RvMEZrMTI3ZV9PU1BFcUk5MmZqS00xYlVvTmlSQ096SEhNa2xqTWdn?oc=5"
+  }
+ ]
+}
